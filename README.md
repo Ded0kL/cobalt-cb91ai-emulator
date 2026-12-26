@@ -1,6 +1,5 @@
 # Cobalt CB-91AI Full-System Emulator
 
-[![CI](https://github.com/Ded0kL/cobalt-cb91ai-emulator/actions/workflows/ci.yml/badge.svg)](https://github.com/Ded0kL/cobalt-cb91ai-emulator/actions/workflows/ci.yml)
 
 An open engineering preview of a **full-system emulator for the original Cobalt
 CB-91AI V1 watch** — the nRF52840 replacement board that keeps the Casio F-91W
