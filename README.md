@@ -1,6 +1,5 @@
 # Cobalt CB-91AI Full-System Emulator
 
-
 An open engineering preview of a **full-system emulator for the original Cobalt
 CB-91AI V1 watch** — the nRF52840 replacement board that keeps the Casio F-91W
 case, glass, buttons and CR2016 cell.
@@ -55,7 +54,9 @@ cd cobalt-cb91ai-emulator
 ```
 
 Keyboard shortcuts in the LCD lab: **M** = MODE, **L** = LIGHT, **A** = ALARM.
-The three watch buttons also respond to pointer/touch input.
+The three watch buttons also respond to pointer/touch input. Run local checks with
+`./scripts/test.sh` (CI workflow will be added once the repository token has
+`workflow` scope).
 
 ## What the final emulator will do
 
@@ -90,7 +91,6 @@ emulation/renode/peripherals  Renode PythonPeripheral shims/models
 web/                          Zero-dependency browser LCD lab / emulator UI
 scripts/                      Bootstrap, flash builder, boot PoC, tests, server
 tests/                        Python unit tests
-.github/workflows/            CI: Python tests + JS syntax check
 ```
 
 ## Hardware target
