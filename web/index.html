@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cobalt CB-91AI Emulator — LCD Lab</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="mark">C</span>
+      <div>
+        <h1>Cobalt CB-91AI Emulator</h1>
+        <p>Original F-91W segment LCD · BU97930 · nRF52840</p>
+      </div>
+    </div>
+    <span class="pill" id="modePill">DISPLAY FIXTURE</span>
+  </header>
+
+  <main class="layout">
+    <section class="watch-card">
+      <div class="watch-shell" id="watchShell">
+        <div class="watch-top">
+          <span>CASIO</span><span>F-91W</span>
+        </div>
+        <div class="lcd" id="lcd">
+          <svg id="glass" viewBox="0 0 480 250" role="img" aria-label="Simulated F-91W segment glass"></svg>
+          <div class="backlight" id="backlight"></div>
+        </div>
+        <div class="watch-caption" id="caption">Demo fixture · click or use keyboard M / L / A</div>
+      </div>
+      <div class="button-row">
+        <button class="watch-btn" data-key="L" id="btnLight" title="LIGHT (L)">LIGHT</button>
+        <button class="watch-btn" data-key="M" id="btnMode" title="MODE (M)">MODE</button>
+        <button class="watch-btn" data-key="A" id="btnAlarm" title="ALARM (A)">ALARM</button>
+      </div>
+    </section>
+
+    <aside class="panel">
+      <div class="card">
+        <h2>Demo scenarios</h2>
+        <div class="segmented" id="faceSelect">
+          <button data-face="clock" class="active">Clock</button>
+          <button data-face="date">Date</button>
+          <button data-face="alarm">Alarm</button>
+          <button data-face="message">Message</button>
+          <button data-face="test">All segments</button>
+        </div>
+        <p class="hint" id="faceHint">Shows a clock-like fixture through the exact BU97930 glass map.</p>
+      </div>
+
+      <div class="card">
+        <h2>Backlight (PWM RGB LED)</h2>
+        <label class="row"><span>Intensity</span><input id="lightIntensity" type="range" min="0" max="100" value="75"></label>
+        <label class="row"><span>Colour</span><input id="lightColour" type="color" value="#d8ffcf"></label>
+        <label class="check"><input id="lightEnabled" type="checkbox"> Backlight on</label>
+      </div>
+
+      <div class="card">
+        <h2>BU97930 state</h2>
+        <div class="kv"><span>Display</span><strong id="stDisplay">off</strong></div>
+        <div class="kv"><span>Duty</span><strong id="stDuty">1/3</strong></div>
+        <div class="kv"><span>Inversion</span><strong id="stInv">frame</strong></div>
+        <div class="kv"><span>Glass COM2 → driver COM0</span><strong>enabled</strong></div>
+        <div class="raw-title">Raw glass (COM0..2 × SEG0..23)</div>
+        <div class="raw-matrix" id="rawMatrix" aria-label="Raw glass segment matrix"></div>
+        <label class="check"><input id="showRaw" type="checkbox"> Show raw matrix overlay</label>
+      </div>
+    </aside>
+  </main>
+
+  <footer>
+    <p>Open engineering preview · original Cobalt display path only (not MIP). See <code>docs/STATUS.md</code> and <code>docs/ROADMAP.md</code>.</p>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>

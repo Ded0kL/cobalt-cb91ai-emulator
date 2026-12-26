@@ -1,0 +1,17 @@
+Cobalt CB-91AI Full-System Emulator
+Copyright 2026 contributors
+
+This project is an independent community emulator for the Cobalt CB-91AI board.
+
+Attribution:
+- Cobalt-Watch/CB-91AI firmware, board DTS, LCD map and hardware documentation
+  are Copyright COBALT Technologies and licensed under Apache-2.0.
+  https://github.com/Cobalt-Watch/CB-91AI
+- F-91W glass segment/character tables originate in Sensor Watch
+  (https://github.com/joeycastillo/Sensor-Watch), MIT License,
+  Copyright (c) 2020 Joey Castillo.
+- Renode is Copyright Antmicro, MIT License. https://renode.io/
+
+The emulator is not affiliated with Casio or Cobalt Technologies. Casio and
+F-91W are trademarks of Casio Computer Co., Ltd. Cobalt is used only to name
+the hardware/firmware being emulated.
